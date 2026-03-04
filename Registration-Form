@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset {
+            width: 80%;
+            padding: 20px;
+            height: auto;
+            margin-left: 10%;
+            margin-top: 0%;
+            margin-bottom: 10%;
+            margin-right: 10%;
+            font-size: 120%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- post method is secured than get method -->
+
+    <form action="action.php" method="post">
+        <fieldset>
+            <legend>Registration Form</legend>
+            <h4>Personal Details:</h4>
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="full-name" required minlength="3" maxlength="50"
+                placeholder="Enter your first Name"><br>
+
+            <label for="last-name">Last Name:</label>
+            <input type="text" id="last-name" name="last-name" required minlength="3" maxlength="50"
+                placeholder="Enter your last name"><br>
+
+            <!-- using Dte Type -->
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required> <br>
+
+            <label for="pwd">Aadhar Number:</label>
+            <input type="number" id="pwd" name="pwd" required minlength="12" maxlength="12"
+                placeholder="Enter your aadhar number"> <br>
+            <!-- using Radio Type -->
+            <label for="gender">Gender:</label>
+            <input type="radio" id="gender" name="gender" required>Female
+            <input type="radio" id="gender" name="gender" required>Male <br>
+
+            <label for="mail">email Id:</label>
+            <input type="text" id="mail" name="mail" required minlength="3" maxlength="50"
+                placeholder="Enter your email id" autocomplete="on"> <br>
+            <!-- using a fie type -->
+            <label for="file">Upload a Resume:</label>
+            <input type="file" id="file" name="file" accept=".pdf" required> <br>
+
+            <label for="file">Upload a Passport size picture:</label>
+            <input type="file" id="file" name="file" accept=".pdf, .jpg, .jpeg" required> <br>
+
+            <h4>Academic Details:</h4>
+            <label for="edu">Qualification:</label>
+            <select id="edu" name="idu" required>
+                <option>Enginering</option>
+                <option>Bsc</option>
+                <option>Msc</option>
+                <option>Diplomo</option>
+                <option>Hsc</option>
+            </select> <br>
+
+            <label for="stream">Mention Stream:</label>
+            <select id="stream" name="stream" required>
+                <option>Tamil</option>
+                <option>English</option>
+                <option>Chemistry</option>
+                <option>Computer science</option>
+                <option>CSe</option>
+                <option>EEE</option>
+            </select> <br>
+
+            <label for="passed">Passed out year:</label>
+            <select name="passed" id="passed">
+                <option>2023</option>
+                <option>2024</option>
+                <option>2025</option>
+                <option>2026</option>
+            </select>
+
+            <br>
+
+            <label for="marks">Enter CGPA:</label>
+            <input type="number" id="marks" name="marks" required> <br>
+            <!-- Choose more than one option to use checkbox istead of radio -->
+            <h4>Choose Preference:</h4>
+            <label for="course">Select a Job Role:</label> <br>
+            <input type="checkbox" id="course" name="course">Java Developer <br>
+            <input type="checkbox" id="course" name="course">Python Developer <br>
+            <input type="checkbox" id="course" name="course">Mern Developer <br>
+            <input type="checkbox" id="course" name="course">Dot Net Developer <br>
+            <input type="checkbox" id="course" name="course"> Web Developer<br>
+
+            <label for="Refer">Referal Id:</label>
+            <input type="text" id="Refer" name="Refer"> <br>
+
+            <label for="Description:">How to know this job:</label><br>
+            <input type="text" id="Description" name="Description" placeholder="Text area"
+                style="height: 200%; width: 20%; padding: 5%;"><br>
+
+            <input type="reset"> <input type="submit">
+        </fieldset>
+    </form>
+</body>
+
+</html>
